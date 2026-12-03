@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+android/
+ios/
+build/
+*.local.*
+.env*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+dist-native/
